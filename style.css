@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* HERO */
+  .hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+              url("gustavo.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 20px;
+}
+}
+
+#typing {
+  font-size: 2.5rem;
+  color: #00ffff;
+  text-align: center;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #00ffff;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* MENU */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* SEÇÕES */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* SKILLS */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skill {
+  border: 1px solid #00ffff;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+/* PROJETOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px #00ffff;
+}
+
+/* FORM */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 12px;
+  background: #00ffff;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
+
+/* 📱 RESPONSIVO EXTRA */
+@media (max-width: 600px) {
+  #typing {
+    font-size: 1.8rem;
+  }
+
+  .hero {
+    height: auto;
+    padding: 40px 20px;
+  }
+}
